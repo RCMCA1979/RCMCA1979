@@ -7,7 +7,7 @@
 ## 🧑‍💻 About Me
 
 - 📍 Based in Madgaon, Goa, India
-- 🔭 Building Python automation tools, Telegram bots, and scraping systems
+- 🔭 Building Python automation tools, Telegram bots, and AI agents
 - 🤖 Interested in AI agents, analytics, deployment workflows, and real-world engineering
 - 📫 Reach me at **ravimadar5654@gmail.com**
 
@@ -20,15 +20,15 @@
 ![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Libraries & Tools:** BeautifulSoup, Requests, Telegram Bot API, Selenium, Pandas, Git/GitHub
+**Libraries & Tools:** BeautifulSoup, Requests, Telegram Bot API, Pandas, NumPy, Git/GitHub
 
 ---
 
 ## 🎯 Focus Areas
 
-- 🤖 **Automation Systems** — building bots and workflow automations
+- 🤖 **AI Agents** — building agentic reasoning systems with tool-calling loops
 - 🕸️ **Data Extraction** — web scraping pipelines and data workflows
-- 🧠 **AI Exploration** — experimenting with AI/ML tools and agents
+- 🧠 **AI Exploration** — experimenting with AI/ML tools and prediction models
 - 📡 **Bot Development** — Telegram bots and notification systems
 - 📊 **Analytics & Dashboards** — real-time data monitoring systems
 
@@ -38,7 +38,8 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [ipl-live-bot](https://github.com/RCMCA1979/ipl-live-bot) | Real-time IPL cricket live score monitoring bot with automated notifications | Python, Telegram Bot API |
+| [wc2026-ai-agent](https://github.com/RCMCA1979/wc2026-ai-agent) | AI agent for FIFA World Cup 2026 match analysis & winner prediction | Python, ReAct, Pandas |
+| [ipl-live-bot](https://github.com/RCMCA1979/ipl-live-bot) | Real-time IPL cricket live score monitoring bot with Telegram notifications | Python, Telegram Bot API |
 | [Stark-volume.1](https://github.com/RCMCA1979/Stark-volume.1) | Documentation and knowledge base for automation workflows | MDX |
 
 ---
